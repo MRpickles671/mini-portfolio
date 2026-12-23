@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Don Gabriel Balagbis | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contacts</a>
+    <button id="theme" type="button">Switch team color</button>
+  </nav>
+  <p class="hello">Hello, World!</p>
+  <div class="hero">
+  <div class="frame"><img src="profile.jpeg" alt="Photo of Don Gabriel Balagbis"></div>
+  <div>
+  <svg class="emblem" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2v11M20 27v11M2 20h11M27 20h11"/><circle cx="20" cy="20" r="2"/></svg>
+  <h1>Don Gabriel Balagbis</h1>
+  <p>BSIT 2B DAY student. I build programs and websites that help people find what they need.</p>
+  <a class="cta" href="#projects">View my projects</a>
+  </div>
+  </div>
+</header>
+  <div class="console">
+    <div class="bar">Developer console</div>
+    <div id="log" aria-live="polite">Type help to see commands.</div>
+    <input id="cmd" aria-label="Console command" placeholder="Type a command, then press Enter" autocomplete="off">
+  </div>
+<main>
+  <section id="about">
+    <h2>About me</h2>
+    <dl class="info">
+      <div><dt>Name</dt><dd>Don Gabriel Balagbis</dd></div>
+      <div><dt>Age</dt><dd>19</dd></div>
+      <div><dt>School</dt><dd>CTU Danao Campus</dd></div>
+      <div><dt>Course</dt><dd>BS Information Technology</dd></div>
+      <div><dt>Section</dt><dd>2B DAY</dd></div>
+      <div><dt>Hobbies</dt><dd>Playing games, editing and listening to music</dd></div>
+      <div><dt>Focus</dt><dd>Web and Java development</dd></div>
+    </dl>
+    <p>I’m an Information Technology student learning web development and Java programming.</p>
+    <ul class="skills"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Java Swing</li><li>GitHub</li></ul>
+  </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="filters">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="java" aria-pressed="false">Java</button>
+      <button type="button" data-filter="web" aria-pressed="false">Web</button>
+    </div>
+    <article data-type="java">
+      <h3>Campus Navigation and Room Finder</h3>
+      <p>A Java Swing group project for locating rooms, using a tree, a hash table and a graph.</p>
+    </article>
+    <article data-type="java">
+      <h3>CarePoint</h3>
+      <p>A clinic patient record and department locator in Java Swing, using a tree, hashing and a graph.</p>
+    </article>
+    <article data-type="web">
+      <h3>Mini Portfolio</h3>
+      <p>This website, built with HTML, CSS and JavaScript and hosted on Vercel.</p>
+    </article>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:gubbyrizud@gmail.com">gubbyrizud@gmail.com</a></p>
+    <p>Phone: <a href="tel:09915350018">09915350018</a></p>
+    <p>GitHub: <a href="https://github.com/MRpickles671">github.com/MRpickles671</a></p>
+  </section>
+</main>
+<footer>© <span id="year"></span> Don Gabriel Balagbis</footer>
+<script src="script.js"></script>
+</body>
+</html>
