@@ -14,7 +14,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 const replies = {
   help: 'Commands: about, hobbies, projects, contact, clear',
-  about: 'Don Gabriel Balagbis, 19, BSIT 2B DAY at CTU Danao Campus.',
+  about: 'Don Gabriel Balagbis, 19, BSIT at CTU Danao Campus.',
   hobbies: 'Playing games, editing and listening to music.',
   projects: 'Campus Navigation and Room Finder, CarePoint, Mini Portfolio.',
   contact: 'gubbyrizud@gmail.com | 09915350018'
